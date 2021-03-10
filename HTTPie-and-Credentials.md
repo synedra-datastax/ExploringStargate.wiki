@@ -54,7 +54,6 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
 </details>
 
 ### Local install
-#### OR
 
 <details>
   <summary>
