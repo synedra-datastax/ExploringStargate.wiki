@@ -10,6 +10,10 @@ In this step, we will:
 
 ---
 
+## 1. Start GitPod
+
+## 2. Set Up Credentials
+
 ### ✅ Step 1a: Go back to the [**Astra** UI](https://astra.datastax.com) and click the **`CONNECT`** button on the line for the database you just created.
 This will bring you to the `Connect` page.
 
