@@ -10,7 +10,7 @@ In this step, we will:
 
 1. [Register and Sign In to Astra](#1-register-and-sign-in-to-astra)
 2. [Configure and create your database](#2-configure-and-create-your-database)
-3. [Activate Cassandra awesome](#3-activate-cassandra-awesome)
+3. [Let Astra Start Up](#3-let-astra-start-up)
 
 One of the first things we need to do is hook up the "plumbing" of our application to talk to our back-end services, namely, our Cassandra database with **Astra**. Once this is in place, we are connected and ready to go with the services we need to power our app.
 
@@ -39,18 +39,14 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 
 ✅ 2. **Choose your plan:** The "Pay as You Go" plan gives you $25/month of traffic and storage, and does not require a credit card - if you get close to the limit we'll let you know.  Click "Get Started."
 
-✅ 2. **Name your Database:** With our new serverless plan you can have as many databases as you need.  For this workshop, use "ExploreStargate" as the database name and "Workshop" as the Keyspace name.
+✅ 3. **Name your Database:** With our new serverless plan you can have as many databases as you need.  For this workshop, use "ExploreStargate" as the database name and "Workshop" as the Keyspace name.
 <img width="846" alt="image" src="https://user-images.githubusercontent.com/77410784/110698184-2e83b280-81a2-11eb-9906-506288876e5f.png">
 
-✅ 3. **Select a cloud provider:** You can use either GCP or AWS.  Chose a region that's geographically close to you.
+✅ 4. **Select a cloud provider:** You can use either GCP or AWS.  Chose a region that's geographically close to you.
 
-✅ 4. **Click `Create Database`**
+✅ 5. **Click `Create Database`**
 
-_Note: We've given you all of the values you need with each instruction. While Astra allows you to fill in these fields with values of your own choosing, **please follow our reccomendations to make the rest of the exercises easier to follow. If you don't, you are on your own! :)**_
-
-![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-create-and-configure-annotated.png?raw=true)
-
-### 3. Activate Cassandra awesome
+### 3. Let Astra Start Up
 Honestly, there's not much to do here, but wait a couple minutes for your Astra database to start up. Once completed, you will have a fully managed Apache Cassandra database ready to rock and power your app.
 
 You will see your new database `Pending` in the Dashboard.
