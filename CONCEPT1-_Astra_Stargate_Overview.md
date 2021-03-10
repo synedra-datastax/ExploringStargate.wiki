@@ -37,11 +37,11 @@ If you are already familiar with our Cassandra stack and just want to move on to
 ## 3. Astra Information
 ![ok](https://github.com/synedra-datastax/ExploringStargate/blob/main/images/Overview2.png?raw=true)
 
-**🔵 NoSQL:**  Cassandra is a NoSQL database.  Unlike many other systems, by default it requires a schema (the Stargate Document API does not require a schema).  There is a CQL query language for working with Cassandra.  CQL does not handle joins, and transactions are unbelievably fast.
+**🔵 Serverless:**  SOMEBODY HELP ME WITH MESSAGING HERE
 
-**🔵 Nodes:**  Cassandra is designed to be distributed.  You decide how many nodes you need, and you can introduce them into your instance without any downtime.  Each node can handle thousands of transactions per second per core, and every node can handle any query.  Nodes keep each other up to date by something called "gossiping", making sure your data stays current.
+**🔵 Free tier:** We replaced our free tier with a $25/month credit which gets you a great deal of bandwidth and storage.  I need examples.  This is super vague. 
 
-**🔵 Datacenters:**  Cassandra can have many nodes per datacenter, and as many data centers as you like.
+**🔵 Stargate:**  All Cassandra instances come with Stargate included.
 
 **🔵 Use cases:** Here's a high level overview of the use cases where Cassandra really shines.
 ![ok](https://github.com/synedra-datastax/ExploringStargate/blob/main/images/Overview1.png?raw=true)
