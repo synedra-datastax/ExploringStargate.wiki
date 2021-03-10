@@ -12,7 +12,7 @@ It doesn't matter if you join our workshop live or you prefer to do at your own 
 
 - **Getting Started**
   - 📚 [Overview of Astra and Stargate](CONCEPT1-_Astra_Stargate_Overview)
-  - ⚒️ [Create Astra Instance](Create Astra Instance)
+  - ⚒️ [Create Astra Instance](Create-Astra-Instance)
   - ⚒️ [HTTPie and Credentials](LAB3_Setup_httpie)
 - **Exploring Stargate**
   - 📚 [Stargate API Types](CONCEPT2_Stargate_APIs)
