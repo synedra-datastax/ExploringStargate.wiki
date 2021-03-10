@@ -4,13 +4,32 @@ You have a couple of options at this point.  If you've already got Node and Pyth
 
 **Objectives**
 In this step, we will:
-1. [Start Gitpod](#1-start-gitpod) or [Install httpie](#1b-install-httpie) (if local)
+1. [Set up IDE](#1-setup-ide) 
 2. [Set up credentials](#2-set-up-credentials) for httpie and @astrajs
 3. [Verify Credentials](#3-verify-credentials) with HTTPie
 
 ---
 
-## 1. Start GitPod
+## 1. Setup IDE
+
+***IMPORTANT!** Don't forget to save when making code changes in your IDE or you might not get expected results.*
+
+To code during the workshop you can either use **your laptop** or the **Cloud-based IDE** Gitpod with everything installed.
+
+### Choose **ONE** of the following (GitPod or Local):
+
+---
+
+<details>
+  <summary>
+    <strong>GitPod online IDE (recommended)</strong>
+    <p><i>Here we explain the Gitpod way</i></p>
+  </summary>
+
+  > Gitpod is a cloud based IDE based on **Eclipse Theia** very similar to VSCode. You need to authenticate with your **Github** account and GitPod will initialize your workspace, building the solution. To initialize your environment follow the instructions below.
+
+[![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/synedra-datastax/ExploringStargate)
+
 
 ## 2. Set Up Credentials
 
