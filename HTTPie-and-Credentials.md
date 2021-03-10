@@ -4,7 +4,7 @@ You have a couple of options at this point.  If you've already got Node and Pyth
 
 **Objectives**
 In this step, we will:
-1. [Start Gitpod](#1-start-gitpod)or [Install httpie](#1b-install-httpie) (if local)
+1. [Start Gitpod](#1-start-gitpod) or [Install httpie](#1b-install-httpie) (if local)
 2. [Set up credentials](#2-set-up-credentials) for httpie and @astrajs
 3. [Verify Credentials](#3-verify-credentials) with HTTPie
 
@@ -13,5 +13,5 @@ In this step, we will:
 ### ✅ Step 1a: Go back to the [**Astra** UI](https://astra.datastax.com) and click the **`CONNECT`** button above the display of the database you just created.
 This will bring you to the `Connect` page.
 
-![Database connect](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-database-click-connect.png?raw=true)
+![image](https://user-images.githubusercontent.com/77410784/110701039-853ebb80-81a5-11eb-8a5f-1d6801932321.png)
 
