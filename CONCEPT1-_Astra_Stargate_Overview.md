@@ -19,8 +19,8 @@ If you are already familiar with our Cassandra stack and just want to move on to
 **🔵 Astra:**  provides a serverless instance of Cassandra.  This comes with a free $25 credit, providing a significant amount of data and transactions.  You're charged only for what you use, and there's no credit card needed.
 
 **🔵 Stargate:**  is an open source engine to provide APIs for Cassandra databases.  It's available free for your use, and comes with every Astra instance.
----
 
+---
 ## 2. Cassandra Details
 ![ok](https://github.com/synedra-datastax/ExploringStargate/blob/main/images/Overview0.png?raw=true)
 
