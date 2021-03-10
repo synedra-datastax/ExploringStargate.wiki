@@ -14,6 +14,8 @@ If you are already familiar with our Cassandra stack and just want to move on to
 
 > *Sources [Cassandra Documentation](https://cassandra.io), [Astra Documentation](https://docs.datastax.com/en/astra/docs/) and [Stargate Documentation](https://stargate.io/docs/stargate/1.0/quickstart/quickstart.html)*
 
+
+
 **🔵 Cassandra:**  is the NoSQL Open Source Database which is the foundation of the stack.  Cassandra powers many extremely large and demanding databases for enterprises around the world, and is the best option for companies needing scalability and performance.
 
 **🔵 Astra:**  provides a serverless instance of Cassandra.  This comes with a free $25 credit, providing a significant amount of data and transactions.  You're charged only for what you use, and there's no credit card needed.
@@ -43,5 +45,11 @@ If you are already familiar with our Cassandra stack and just want to move on to
 
 **🔵 Stargate:**  All Cassandra instances come with Stargate included.
 
-**🔵 Use cases:** Here's a high level overview of the use cases where Cassandra really shines.
-![ok](https://github.com/synedra-datastax/ExploringStargate/blob/main/images/Overview1.png?raw=true)
+---
+
+#### Ok, let's move on and get into our first lab, where we get our Astra instance.
+
+<p align="center">
+<a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Get&Your&Astra&Instance&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
