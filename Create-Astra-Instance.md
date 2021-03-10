@@ -44,7 +44,7 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 ✅ 2. **Choose your plan:** The "Pay as You Go" plan gives you $25/month of traffic and storage, and does not require a credit card - if you get close to the limit we'll let you know.  Click "Get Started."
 
 ✅ 2. **Name your Database:** With our new serverless plan you can have as many databases as you need.  For this workshop, use "ExploreStargate" as the database name and "Workshop" as the Keyspace name.
- 
+<img width="846" alt="image" src="https://user-images.githubusercontent.com/77410784/110698184-2e83b280-81a2-11eb-9906-506288876e5f.png">
 
 ✅ 2. **Select a cloud provider:** The free tier only allows GCP, other tiers will allow the other vendors.
 
