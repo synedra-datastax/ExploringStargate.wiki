@@ -11,7 +11,7 @@ It doesn't matter if you join our workshop live or you prefer to do at your own 
 ## 🗓️ Table of Contents
 
 - **Getting Started**
-  - 📚 [Overview of Astra and Stargate](CONCEPT1-_Astra_Stargate_Overview)
+  - 📚 [Overview of Astra and Stargate](Stack-Overview)
   - ⚒️ [Create Astra Instance](Create-Astra-Instance)
   - ⚒️ [HTTPie and Credentials](LAB3_Setup_httpie)
 - **Exploring Stargate**
