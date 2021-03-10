@@ -4,7 +4,7 @@ If you are already familiar with our Cassandra stack and just want to move on to
 
 **We will cover:**
 
-1. [Top Level Overview of the Astra stack][#1-top-level]
+1. [Top Level Overview of the Astra stack](#1-top-level)
 2. [Cassandra Details](#2-cassandra-details)
 3. [Astra Information](#3-astra-information)
 4. [Stargate APIs](#4-stargate-apis)
