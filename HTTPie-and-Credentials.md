@@ -27,10 +27,29 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
   </summary>
 
   > Gitpod is a cloud based IDE based on **Eclipse Theia** very similar to VSCode. You need to authenticate with your **Github** account and GitPod will initialize your workspace, building the solution. To initialize your environment follow the instructions below.
-
-[![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/synedra-datastax/ExploringStargate)
-
-[![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/from-referrer/)
+  > 
+  > ✔ Open a new tab in your browser and paste in the following partial URL. Do not submit the page just yet.
+  > #### 📘 URL to copy
+  > ```shell
+  > gitpod.io/#
+  > ```
+  >
+  > ![Paste in Gitpod url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-in-gitpod-url.png?raw=true)
+  > 
+  > ✔ Now, go to **YOUR** battlestax repository and copy its URL.
+  > 
+  > ![Copy your repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-nav-to-your-repo.png?raw=true)
+  >
+  > ✔ Finally, paste your repo URL at the end of the gitpod URL combining the two and hit `enter` to submit the page.
+  >
+  > ![Gitpod full url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-full-url.png?raw=true)
+  >
+  > Once started your page should look something like this.
+  >
+  > ![Gitpod full url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-launch.png?raw=true)
+  >
+  > _Notice the blue cube. You may also see some messages about downloading images. It might take a minute for the environment to startup, but if you are seeing this you should be good to go. Move on to the next step._
+</details>
 
 
 ## 2. Set Up Credentials
