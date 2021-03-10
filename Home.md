@@ -1,4 +1,4 @@
-# 🚀 Harnessing the Stargate API with Node.js 💻 Workshop
+# 🚀 C* Made Easy: Harnessing Stargate APIs with Node.js
 
 You've probably heard of Cassandra, and thought about using it, but learning another query language is a lot of overhead and hosting adds even more.  In this workshop, you're going to create a serverless Astra instance, giving you a Cassandra backend with a generous allotment of traffic and data - no credit card required.  Even better, that Astra instance gives you free API access to your database, using REST, GraphQL or a JSON-based Document API.
 
