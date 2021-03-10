@@ -20,6 +20,8 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
 
 ---
 
+### GitPod
+
 <details>
   <summary>
     <strong>GitPod online IDE (recommended)</strong>
@@ -50,6 +52,46 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
   >
   > _Notice the blue cube. You may also see some messages about downloading images. It might take a minute for the environment to startup, but if you are seeing this you should be good to go. Move on to the next step._
 </details>
+
+### Local install
+#### OR
+
+<details>
+  <summary>
+    <strong>Local IDE</strong>
+    <p><i>Here we explain how to work locally</i></p>
+  </summary>
+
+  > ```diff
+  > + We assume people working locally are not beginners
+  > + They should be autonomous to install a development > environment.
+  > ```
+  > 
+  > Here are the tools you need:
+  > - [x] [NodeJS 12.x+](https://nodejs.org/en/download/)
+  > - [x] [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+  > - [x] An IDE like [Visual Studio Code](https://code.visualstudio.com/Download) or [Jetbrain WebStorm](https://www.jetbrains.com/webstorm/download/#section=mac) or [Atom](https://atom.io/)
+  > 
+  > ✔ Clone **_your_** `BattleStax` repository to localhost, use the following command in your terminal to do so:
+  > 
+  > #### 📘 Command to execute
+  > ```shell
+  > git clone git@github.com:[your_github_id]/battlestax.git
+  > ```
+  > ✔  Move to the proper directory
+  > #### 📘 Command to execute
+  > ```shell
+  > cd battlestax
+  > ```
+  > ✔ Install Battlestax Dependencies. These are specified in the `package.json` file.
+  > 
+  > #### 📘 Command to execute
+  > ```shell
+  > npm install
+  > ```
+
+</details>
+
 
 
 ## 2. Set Up Credentials
