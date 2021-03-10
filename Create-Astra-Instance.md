@@ -49,17 +49,15 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 ### 3. Let Astra Start Up
 Honestly, there's not much to do here, but wait a couple minutes for your Astra database to start up. Once completed, you will have a fully managed Apache Cassandra database ready to rock and power your app.
 
-You will see your new database `Pending` in the Dashboard.
-![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-dashboard-pending.png?raw=true)
+You will see your new database `Pending` or `Initializing` in the Dashboard.
+<img width="764" alt="image" src="https://user-images.githubusercontent.com/77410784/110698853-047ec000-81a3-11eb-98a1-bc80c2b175d0.png">
 
 The status will change to `Active` when the database is ready, this will only take 2-3 minutes and you will also receive an email when it is ready.
-
-![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-dashboard-active.png?raw=true)
 
 #### Awesome! While you are waiting for your database to startup feel free to move to the next section.
 
 <p align="center">
-<a href="../../battlestax/wiki/CONCEPT2_What-can-Netlify-do-for-you">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/HTTPie-and-Credentials">
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Set+up+Credentials&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
