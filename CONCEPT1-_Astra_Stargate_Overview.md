@@ -21,7 +21,6 @@ If you are already familiar with our Cassandra stack and just want to move on to
 **🔵 Stargate:**  is an open source engine to provide APIs for Cassandra databases.  It's available free for your use, and comes with every Astra instance.
 
 ## 1. Cassandra Details
-
 ![ok](https://github.com/synedra-datastax/ExploringStargate/blob/main/images/Overview0.png?raw=true)
 
 **🔵 NoSQL:**  Cassandra is a NoSQL database.  Unlike many other systems, by default it requires a schema (the Stargate Document API does not require a schema).  There is a CQL query language for working with Cassandra.  CQL does not handle joins, and transactions are unbelievably fast.
@@ -30,9 +29,7 @@ If you are already familiar with our Cassandra stack and just want to move on to
 
 **🔵 Datacenters:**  Cassandra can have many nodes per datacenter, and as many data centers as you like.
 
-
 **🔵 Use cases:** Here's a high level overview of the use cases where Cassandra really shines.
-
 ![ok](https://github.com/synedra-datastax/ExploringStargate/blob/main/images/Overview1.png?raw=true)
 
 
