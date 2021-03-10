@@ -30,6 +30,8 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
 
 [![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/synedra-datastax/ExploringStargate)
 
+[![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/from-referrer/)
+
 
 ## 2. Set Up Credentials
 
