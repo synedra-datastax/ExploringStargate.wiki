@@ -1,105 +1,89 @@
-# ⚒️ Setup and deploy your first app
-### Exercise time: _~15 minutes_
+# ⚒️ Create your Astra instance
+### Exercise time: _~10 minutes_
 
-Once you get your tools and environment setup you'll be good to go, not just for this workshop, but for your own **JAMStack** applications moving forward. Just repeat the process for your own application repositories.
+**Objectives**
 
-We're going to start with just the basics and then build up our capabilities from there.
+In this step, we will:
+- Create an Astra database to store data
 
 **We will cover:**
 
-1. [Create your `BattleStax` repository](#1-create-your-battlestax-repository)
-2. [Setup `Netlify` account](#2-setup-netlify-account)
-2. [Summary](#3-summary)
+1. [Register and Sign In to Astra](#1-register-and-sign-in-to-astra)
+2. [Configure and create your database](#2-configure-and-create-your-database)
+3. [Activate Cassandra awesome](#3-activate-cassandra-awesome)
 
-![Template CTRL click](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/architecture2.png?raw=true)
+One of the first things we need to do is hook up the "plumbing" of our application to talk to our back-end services, namely, our Cassandra database with **Astra**. Once this is in place, we are connected and ready to go with the services we need to power our app.
+
+We will be making use of the Document API and REST API to connect to our **Astra** database. The **Stargate** API framework allows developers the freedom to access **Astra** with a variety of APIs.  The REST and GraphQL APIs make it easy to interact with standard Cassandra databases. **With the Document API, you can save and search schemaless JSON documents in Cassandra**. No need to use SQL, CQL, or any database drivers to talk to the data layer. Just code and move on.
+
+_ehem...for those of you familiar with Apache Cassandra, yes, I just said you could skip data modeling._
+
+![Document API Flow](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/document-api.png?raw=true)
 
 ---
 
-## 1. Create your `BattleStax` repository
+The `ASTRA` service is available at url [https://astra.datastax.com](https://dtsx.io/workshop). `ASTRA` is the simplest way to run Cassandra with zero operations at all - just push the button and get your cluster. `Astra` offers $25 credit/month and requires no credit card to setup.  That $25 gives you a lot of storage space and transactions, and you have no worries of being accidentally charged.
 
-*The very first thing we want to do is create a copy of the BattleStax repository into **YOUR** GitHub account. This is important because as part of this workshop you will deploy the BattleStax application to production and will need your own repository to do so. To do this we will make a copy the DataStax-Examples/battlestax repo using a template.*
+### 1. Register and Sign In to Astra
 
-**✅ Step 1a. Launch the BattleStax repo into another tab**
+### ✅ Step 1a. Use the dialogs to create and account and/or sign in
+You can use your `Github`, `Google` accounts or register with an `email`.
 
-This might seem like an odd step, but will allow you to keep your place in the instructions you are reading now until you move to the new repo. Scroll up on the **GitHub** repo page, **_Right-Click_** on the **`battlestax`** repo name, and choose **`Open Link in New Tab`** to launch it in a new tab:
+Make sure to chose a password with minimum 8 characters, containing upper and lowercase letters, at least one number and special character
+- [Registration Page](https://dtsx.io/workshop)
 
->![Template CTRL click](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-ctrl-click.png?raw=true)
+![Registration Image](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/login-1000.png?raw=true)
 
+- [Authentication Page](https://dtsx.io/workshop)
 
-**✅ Step 1b. Use template to copy repository into YOUR GitHub account**
+![Login Image](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/signin-raw.png?raw=true)
 
-✔ From the new tab you just launched, click on the **`Use this template`** button up on the top right of the page.
+### 2. Configure and create your database
+✅ 1. All of our databases are now serverless, so just click "Create Database" in the left pane and you're good to go.
 
->![Template CTRL click](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-click-use-template.png?raw=true)
+✅ 2. **Choose your plan:** The "Pay as You Go" plan gives you $25/month of traffic and storage, and does not require a credit card - if you get close to the limit we'll let you know.  Click "Get Started."
 
-✔ On the **Create a new repository from battlestax** dialog, choose the repository you wish to fork the repo to. This should be to one of YOUR personal GitHub orgs.
+✅ 2. **Name your Database:** With our new serverless plan you can have as many databases as you need.  For this workshop, use "ExploreStargate" as the database name and "Workshop" as the Keyspace name.
+ 
 
-- Ensure to choose the **`Public`** option and **`include all branches`** then click the **`Create repository from template`** button
+✅ 2. **Select a cloud provider:** The free tier only allows GCP, other tiers will allow the other vendors.
 
->![Template create repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-create-repo.png?raw=true)
+✅ 3. **Select the region**: This is the region where your database will reside physically (choose one close to you or your users). For people in EMEA please use `europe-west1` idea here is to reduce latency.
 
-It should only take a moment for **GitHub** to generate a new repository in your account.
+✅ 4. **Click `Configure Database`**
 
-**✅ Step 1c. Navigate back to your place in the docs**
+_Note: The cloud provider `GCP` is chosen by default when using the **FREE** tier. Paid tiers allow provider choice._
 
-✔ Once complete you should now have your own battlestax repo within YOUR account. Notice both the GitHub org is no longer `DataStax-Examples` and the text `generated from DataStax-Examples/battlestax`.
+![pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-choose-a-plan-annotated.png?raw=true)
 
->![Template create repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-complete.png?raw=true)
+_Note: We've given you all of the values you need with each instruction. While Astra allows you to fill in these fields with values of your own choosing, **please follow our reccomendations to make the rest of the exercises easier to follow. If you don't, you are on your own! :)**_
 
-_The org **"SonicDMG"** you see there is just the example I used from my personal account. You will see a different organization in your case._
+✅ 5. **Fill in the database name** - `battlestax_db`.
 
-### [🔝](#%EF%B8%8F-table-of-contents)
+✅ 6. **Fill in the keyspace name** - `battlestax`. It's really important that you use the name battlestax here in order for all the exercises to work well. We realize you want to be creative, but please just roll with this one today.
 
-## 2. Setup Netlify account
+✅ 7. **Fill in the Database User name** - `battle_user`. Note the user name is case-sensitive. Please use the case we suggest here.
 
-**✅ Step 2a. Setup a Netlify account**
+✅ 8. **Fill in the password** - `battle_password1`. Fill in both the password and the confirmation fields. Note that the password is also case-sensitive. Please use the case we suggest here.
 
-✔ Using the link [HERE](https://www.netlify.com), sign up for a new account and follow **Netlify's** instructions to create a **`New Site from Git`** (_you must be logged in to see this option_).
+✅ 9. **Create the database**. Review all the fields to make sure they are as shown, and click the **`Create Database`** button.
 
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-signin.png?raw=true)
+![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-create-and-configure-annotated.png?raw=true)
 
-✔ Once signed in, you should land on the following page.
+### 3. Activate Cassandra awesome
+Honestly, there's not much to do here, but wait a couple minutes for your Astra database to start up. Once completed, you will have a fully managed Apache Cassandra database ready to rock and power your app.
 
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-empty.png?raw=true)
+You will see your new database `Pending` in the Dashboard.
+![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-dashboard-pending.png?raw=true)
 
+The status will change to `Active` when the database is ready, this will only take 2-3 minutes and you will also receive an email when it is ready.
 
-**✅ Step 2b. Create a new site**
+![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-dashboard-active.png?raw=true)
 
-✔ Move to the `Sites` tab and Click the `New site from git` button.
-
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-1.png?raw=true)
-
-✔ On the new page select `Github` and locate the proper repository in your github Account.
-
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-2.png?raw=true)
-
-✔ After allowing the `Netlify` application on Github select the `BattleStax` repository.
-
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-3.png?raw=true)
-
-✔ Use all of the defaults for `Basic Build Settings` and click **`Deploy Site`**.
-
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-4.png?raw=true)
-
-**✅ Step 2c. Deploy your site**
-
-✔ Once deployed copy the domain name of your new site from **Netlify**.
-
->![Netlify URL Example](https://raw.githubusercontent.com/kidrecursive/battlestax-tutorial/step-1/tutorial/netlify_url.png)
-
-✔ We'll let that bake for a moment and move on to the next section. It will take Netlify a couple minutes to spin everything up. We'll come back to this interface in an upcoming section.
-
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-7.png?raw=true)
-
-### [🔝](#%EF%B8%8F-table-of-contents)
-
-## 3. Summary
-At this point, by creating a new site from **GitHub** in **Netlify** anytime you commit to master your site will automatically be deployed with a **CI/CD** pipeline. No servers needed. This is seriously powerful stuff and really gets at the core of what we're all good at, coding. 
-
-#### As we move on we'll dive deeper into what this all means and how it's hooked up. Click on the button below to create your database.
+#### Awesome! While you are waiting for your database to startup feel free to move to the next section.
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB2_Create-your-Astra-instance">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB2%3A+Create+your+Astra+instance&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/CONCEPT2_What-can-Netlify-do-for-you">
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
