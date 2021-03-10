@@ -50,5 +50,5 @@ If you are already familiar with our Cassandra stack and just want to move on to
 #### Ok, let's move on and get into our first lab, where we get our Astra instance.
 
 <p align="center">
-<a href="../../exploringstargate/wiki/LAB1_Create_astra/button.png?t=NEXT+-+Get+Your+Astra+Instance&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../ExploringStargate/wiki/LAB1_Create_astra/button.png?t=NEXT+-+Get+Your+Astra+Instance&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
