@@ -32,6 +32,7 @@ If you are already familiar with our Cassandra stack and just want to move on to
 
 **🔵 Use cases:** Here's a high level overview of the use cases where Cassandra really shines.
 ![ok](https://github.com/synedra-datastax/ExploringStargate/blob/main/images/Overview1.png?raw=true)
+
 ---
 
 **🔵 API:** is a backend serving real time data through either REST or GraphQL, endpoints to interact with fetch, ajax,axios
