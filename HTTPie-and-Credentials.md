@@ -36,15 +36,15 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
   > gitpod.io/#
   > ```
   >
-  > ![Paste in Gitpod url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-in-gitpod-url.png?raw=true)
+  > ![Paste in Gitpod url](https://github.com/synedra-datastax/ExploringStargate/blob/master/tutorial/gitpod-paste-in-gitpod-url.png?raw=true)
   > 
-  > ✔ Now, go to **YOUR** battlestax repository and copy its URL.
+  > ✔ Now, go to **YOUR** ExploringStargate repository and copy its URL.
   > 
-  > ![Copy your repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-nav-to-your-repo.png?raw=true)
+  > ![Copy your repo](https://github.com/synedra-datastax/ExploringStargate/blob/master/tutorial/gitpod-nav-to-your-repo.png?raw=true)
   >
   > ✔ Finally, paste your repo URL at the end of the gitpod URL combining the two and hit `enter` to submit the page.
   >
-  > ![Gitpod full url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-full-url.png?raw=true)
+  > ![Gitpod full url](https://github.com/synedra-datastax/ExploringStargate/blob/master/tutorial/gitpod-full-url.png?raw=true)
   >
   > Once started your page should look something like this.
   >
